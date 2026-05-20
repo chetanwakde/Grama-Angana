@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #ecfdf5;
+  --color-primary-100: #d1fae5;
+  --color-primary-500: #10b981;
+  --color-primary-600: #059669;
+  --color-primary-700: #047857;
+  
+  --color-secondary-50: #fff7ed;
+  --color-secondary-100: #ffedd5;
+  --color-secondary-500: #f97316;
+  --color-secondary-600: #ea580c;
+  
+  --color-earth-50: #f8fafc;
+  --color-earth-100: #f1f5f9;
+  --color-earth-200: #e2e8f0;
+  --color-earth-300: #cbd5e1;
+  --color-earth-400: #94a3b8;
+  --color-earth-500: #64748b;
+  --color-earth-600: #475569;
+  --color-earth-700: #334155;
+  --color-earth-800: #1e293b;
+  --color-earth-900: #0f172a;
+
+  --shadow-premium: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-earth-50 text-earth-900 font-sans antialiased overflow-x-hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Safe Area for Mobile */
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 rounded-3xl shadow-premium transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 text-white font-bold rounded-2xl transition-all active:scale-95 disabled:opacity-50 disabled:active:scale-100 flex items-center justify-center gap-2;
+  }
+
+  .input-field {
+    @apply w-full bg-earth-100 border-none rounded-2xl px-5 py-4 text-earth-900 font-medium focus:ring-2 focus:ring-primary-500 outline-none transition-all placeholder:text-earth-400;
+  }
+
+  /* Responsive Container */
+  .app-container {
+    @apply max-w-2xl mx-auto w-full px-4 pt-24 pb-32 min-h-screen relative;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Scrollbar Hide */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

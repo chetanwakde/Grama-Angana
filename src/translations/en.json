@@ -1,0 +1,43 @@
+{
+  "common": {
+    "welcome": "Welcome to Grama-Angana",
+    "home": "Home",
+    "calendar": "Calendar",
+    "maintenance": "Maintenance",
+    "events": "Events",
+    "assistant": "AI Assistant",
+    "keyholder": "Key Holder",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit"
+  },
+  "auth": {
+    "login": "Sign In",
+    "getOtp": "Get OTP",
+    "verify": "Verify OTP",
+    "enterEmail": "Enter your email",
+    "enterOtp": "Enter the 6-digit code",
+    "resend": "Resend OTP"
+  },
+  "booking": {
+    "request": "Request Booking",
+    "eventName": "Event Name",
+    "purpose": "Purpose",
+    "attendees": "Expected Attendees",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "status": "Booking Status",
+    "conflict": "This slot is already booked",
+    "success": "Booking request submitted!"
+  },
+  "maintenance": {
+    "title": "Maintenance Jar",
+    "reportedBy": "Reported by",
+    "pledge": "Pledge Support",
+    "funded": "Funded",
+    "target": "Target",
+    "needsRepair": "Needs Repair"
+  }
+}
